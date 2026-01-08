@@ -1,0 +1,56 @@
+Journal date,paper,type of CV,porpuse,other details,general info
+Neuroimage_Mar23_268,A-machine-learning-based-approach-towards-high-dimensional-med,holdout + k-fold + leave one site/ study ,evaluation + hp tuning ,"3 folds, 5 folds, leave-1-study-out",
+,LARO--Learned-acquisition-and-reconstruction-optimization-to-acce,holdout ,evaluation ,reguilar train test validation,improve the acquisition and reconstruction of QSM in MRI by developing a new framework called LARO. The primary motivation was to overcome the compromise between scan time and spatial resolution in QSM
+,Speech-intelligibility-changes-the-temporal-evolution-of-neural,k-fold + leave one out ,evaluation + hp tuning ,5 fold for evaluating and loo for choosing best ridge parameter,"didnt use nested cv, and randomized triels are unclear"
+,The-impact-of-sociality-and-affective-valence-on-brain-activati,leave one out ,evaluation ,leave-one-out cross validation for model assessment ,
+Neuroimage_feb23_2_267,Early-brain-morphometrics-from-neonatal-MRI-predict-motor-and-cog,holdout + k-fold ,evaluation + hp tuning ,"five fold for hp of lasso alpha on train data, then applying model with best alpha on test data",
+,Neural-tracking-of-linguistic-and-acoustic-speech-representation,k-fold ,hp tuning ,10 fold cv for 1 hp tuning,
+Neuroimage_feb23_1_266,Deep-neural-networks-effectively-model-neural-adaptation-to-changi,holdout + k-fold ,hp tuning ,jacknife cv which is leave 1 division block out.and reguilar cv for hp tuning ,"devided the data to 18 division blocks. 1 is test completly, the remaining 17 are beiing used in jacknife cv - train on 16 folds and test on the remaining one."
+,Identification-of-cerebral-cortices-processing-acceleration--veloc,k-fold ,evaluation ,five fold for validation,
+,Targeting-targeted-memory-reactivation--Characteristics-of-cued,k-fold ,evaluation ,five fold for validation,
+Neuroimage_jan23_265,Are-advanced-methods-necessary-to-improve-infant-fNIRS-data-analysi,holdout + k-fold ,evaluation + hp tuning ,A 5-fold cross-validation was conducted where training and testing sets were generated with non-overlapping subjects. The reported outcomes were the average of these tests. The SVM's parameters were derived from the cross-validation procedure within the training set only.,
+,Categorization-learning-induced-changes-in-action-representatio,k-fold + nested cv + leave one run out ,evaluation ,,
+,Concurrent-contextual-and-time-distant-mnemonic-information-co-ex,leave one run out ,unknown,leave one run out (4 runs),
+,Ensemble-learning-for-the-detection-of-pli-de-passages-in-the-s,k-fold + nested cv + separate validation set ,evaluation + hp tuning ,,
+,Single-timepoint-low-dimensional-characterization-and-classificati,holdout + separate validation set ,evaluation + hp tuning + feature ,,
+,Temporal-expectation-based-on-the-duration-variability-modulates-,k-fold ,evaluation ,10 fold cv for model performance evaluation,
+Neuroimage_Dec_22,A-unified-model-for-reconstruction-and-R2--mapping-of-accelerated,holdout + k-fold ,unknown,"3 fold cv with train val test, they have around 50 subjects. they train a nn ",
+,Altered-brain-iron-depositions-from-aging-to-Parkinson-s-disease-a,k-fold ,evaluation ,"5 fold cv, 1000 reps. they did a linear regression with no hp. wnted to diffrenciate between iron in hc and patients.",
+,Brain-network-architecture-constrains-age-related-cortical-th,k-fold ,evaluation ,more than 2000 subjects. 10 fold cv for model robustness testing,
+,Dissociation-and-hierarchy-of-human-visual-pathways-for-simultane,k-fold + leave one out ,evaluation + hp tuning ,"they trained cnn. they used 10 fild cv for accuracy estimation. they also trained a ridge reg to see how good the classifier is, and used loo for hp tuning. boring",
+,Group-polarization-calls-for-group-level-brain-communication,leave one subject out ,unknown,leave-out one group (subjects),
+,Imitation-encourages-empathic-capacity-toward-other-individuals-,leave one run out ,feature ,A cross-validation approach was used to identify the brain areas where the eﬀect of imitation on empathizing with other individuals could be encoded.. eight-fold leave-one-run-out cross-validation,
+,L-DOPA-enhances-neural-direction-signals-in-younger-and-older-,k-fold ,evaluation ,"Cross-validation was done separately for L-DOPA and placebo sessions.
+Each session was split into into three folds, and cross-validated decoding was performed across these folds from the same session.",
+,Large-scale-neural-network-computations-and-multivariate-represen,leave one subject out ,evaluation ,leave subjects out 5 fold cv.  for accuracy of the decoders ,
+,Multistage-classification-identifies-altered-cortical-phase--and,k-fold + leave one out + leave one subject out ,evaluation + hp tuning + feature ,,
+,Novel-neuroelectrophysiological-age-index-associated-with-imaging,k-fold ,evaluation ,"brain age. to train and validate the brain age prediction model, a 10-fold cross validation was used.",
+,Through-the-looking-glass--Deep-interpretable-dynamic-directed-c,k-fold + separate validation set ,evaluation + hp tuning ,,
+,Accommodating-site-variation-in-neuroimaging-data-using-normativ_2022_NeuroI,unknown,unknown,,
+Neuroimage_Nov22-2,A-spatio-temporal-decomposition-framework-for-dynamic-functional,leave one subject out + leave one run out + separate validation set ,evaluation + hp tuning + generalization ,"cross subjects, cross runs and additional dataset. robustness to model and generalizabikiry and hp tuning. 10 runs of fmri for 10 subjects, and a schizofrenia dataset.",doesnt look nested. the validation is very weird as they kept going untill the test and train were simillar
+,Associations-between-brain-imaging-and-polygenic-scores-of-mental,k-fold ,evaluation + generalization ,100 times 10 fold cv,they did not get significant results in the cv and concluded that  their results are not generalizable.
+,Brainstem-speech-encoding-is-dynamically-shaped-online-by-fluctu,leave one subject out ,evaluation ,"4 fold leave subject out where 5 subjects ere in each fold, 20 subjects, each did 2 runs. linear SVM classifier.",correlations
+,Capturing-brain-cognition-relationship--Integrating-task-based-fMR,nested cv + leave one subject out ,evaluation + generalization ,"out of time. nested cv with leave groups out (in each fold, a group of families were together). they also tested out of time sanle, where a group of people scanned twice from their data. pca on folds that were not held out",
+,Comparison-of-individualized-behavioral-predictions-across-anatom,nested cv + leave one subject out + leave one site/ study + separate validation set ,evaluation + generalization ,"nested cv, leave subject out (families) leave site out and two dtasets",
+,Cross-paradigm-integration-shows-a-common-neural-basis-for-avers,k-fold + leave one subject out ,unknown,5 fold and leave subject out. svm for classification. ,
+,Dynamics-of-retinotopic-spatial-attention-revealed-by-multifoc,leave one run out ,evaluation ,,
+,Enhanced-mirror-neuron-network-activity-and-effective-connectivit,k-fold + nested cv + leave one subject out ,evaluation + hp tuning ,,
+,Event-related-microstate-dynamics-represents-working-memory-pe,k-fold ,evaluation ,,
+,Generalization-of-cortical-MOSTest-genome-wide-associations-wit,holdout + separate validation set ,evaluation + generalization ,"10 times train test splits, out of sample validation. 2 data sets.",
+,Goal-specific-brain-MRI-harmonization,holdout ,evaluation + hp tuning ,hold out for hp tuning and group out for model performance,
+,IC-U-Net--A-U-Net-based-Denoising-Autoencoder-Using-Mixtures-of-I,holdout ,evaluation ,,
+,Investigating-the-temporal-pattern-of-neuroimaging-based-brain-age,k-fold ,evaluation ,,brain age gap
+,OpenBHB--a-Large-Scale-Multi-Site-Brain-MRI-Data-set-for-Age-Pr,unknown,no elaboration,,
+,Predicting-brain-activation-maps-for-arbitrary-tasks-with-cogni,nested cv ,evaluation + hp tuning + generalization ,,
+,Understanding-transformation-tolerant-visual-object-representatio,k-fold ,unknown,,svm classifier to distinguish between pairs of object categories at one value of a nonidentity feature.they had runs and subjects but didnt do any validation bases on them. they also stated n fold cv and not explicitly
+Neuroimage_Nov22-1,A-reusable-benchmark-of-brain-age-prediction-from-M-EEG-restin,unknown,unknown,,
+,Combination-of-structural-and-functional-connectivity-explains-un,other ,evaluation ,BBC-CV. pca then regression model. normalized data before splits,
+,Cross-cohort-replicability-and-generalizability-of-connectivity-,k-fold + leave one site/ study ,generalization ,tried to to the same preprosseing for 4 datasets,
+,Effects-of-awareness-and-task-relevance-on-neurocomputational-mo,holdout ,evaluation ,,
+,Machine-learning-of-large-scale-multimodal-brain-imaging-data-re,nested cv ,evaluation + hp tuning ,,
+,Neural-substrates-of-saccadic-adaptation--Plastic-changes-versus-,leave one run out ,evaluation ,svm. no hp tuning,
+,The-initial-decrease-in-7T-BOLD-signals-detected-by-hyperalignmen,k-fold + separate validation set ,evaluation + generalization ,"they trained a model to categorize scared or happy face. they had 36 participants, and each did 64 trials. they did some preprossesing that enabled them to remove the structural variability among individuals, therfore for cv they did a simple 10 fold for model evaluation instead of a leave one subject out. they used lasso. The study employed the hyperalignment method, stacking individual BOLD activities in a common space to simulate a large number of trials from a single subject.they also did a 5 fold cv on another dataset to test generlizability",
+,The-role-of-motion-in-the-neural-representation-of-social-intera,leave one subject out ,unknown,,
+Neuroimage_Nov22-0,Decoding-the-temporal-dynamics-of-affective-scene-processing,k-fold ,unknown,"10 fild cv, SVM to find patterns, no hp tuning, correlated data","EEG data of 30~ patients where to reduce noise and increase decoding robustness, 5 consecutive EEG data points (no overlap) were averaged, resulting in a smoothed EEG timeseries"
+,Representational-coding-of-overt-and-covert-orienting-of-visuospa,k-fold ,evaluation ,"The task consisted of four runs of trials and each run consisted of 16 blocks with 8 trials in each block. (516 trials). to evaluate the performance of this binary classification, in which all trials were randomly divided into 10 folds. 18 participants, each had multiple runs and it is unclear how they treated the correlations between the patients with a simple k fold, and not leave one subject out. also: no hp tuning. also: the values of each input feature were normalized across all trials",The linear SVM in this study modeled the relationship between the orienting type in each trial (target variable) as a weighted sum across the activation across voxels in an ROI of the FPN(input features).
+,Towards-the-interpretability-of-deep-learning-models-for-multi-mo,holdout ,evaluation ,train test validation. 5 fold cv. 10 fold cv,
